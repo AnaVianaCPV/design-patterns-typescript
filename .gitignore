@@ -1,0 +1,14 @@
+# Dependências
+node_modules/
+
+# Arquivos de Build (onde o TS vira JS)
+dist/
+out/
+build/
+
+# Logs de erro
+npm-debug.log*
+yarn-error.log*
+
+# Variáveis de ambiente (senhas e chaves)
+.env
